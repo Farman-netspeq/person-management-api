@@ -2,7 +2,6 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-
 namespace DotNetReactCrud.Controllers
 {
     [Route("api/[controller]")]
@@ -15,6 +14,7 @@ namespace DotNetReactCrud.Controllers
             _context = context;
         }
 
+        //Add Person API
         [HttpPost]
         public async Task<IActionResult> AddPerson(Person person)
         {
@@ -35,6 +35,7 @@ namespace DotNetReactCrud.Controllers
             }
 
         }
+        //Get All persons API
         [HttpGet]
         public async Task<IActionResult> GetPeople()
         {
@@ -50,6 +51,8 @@ namespace DotNetReactCrud.Controllers
             }
 
         }
+
+        //Get a single person API
         [HttpGet("{id:int}")]
         public async Task<IActionResult> GetPerson(int id)
         {
@@ -69,6 +72,8 @@ namespace DotNetReactCrud.Controllers
             }
 
         }
+
+        //Update a Person API
         [HttpPut("{id:int}")]
         public async Task<IActionResult> UpdatePerson(int id, [FromBody] Person person)
         {
@@ -93,6 +98,7 @@ namespace DotNetReactCrud.Controllers
 
         }
 
+        //Delete a Person API
         [HttpDelete("{id:int}")]
         public async Task<IActionResult> DeletePerson(int id)
         {

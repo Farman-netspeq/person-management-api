@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DotNetReactCrud")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+290ffcd8b83d2d5525aa261ec31286b329de07d9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+378709a7c9cd03880e5a3f8d3e25170640422250")]
 [assembly: System.Reflection.AssemblyProductAttribute("DotNetReactCrud")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DotNetReactCrud")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
